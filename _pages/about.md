@@ -35,6 +35,8 @@ Mixture-of-Experts Multi-View Large Vision-Language Models for Multimodal Fake N
 </div>
 -->
 
+- **Guofan Liu**, Yannan Sun, Qiang Liu, Lihua Zhang, Shu Wu, Liang Wang. I²-LoRA: Efficiently Adapting MLLMs for Multimodal Fake News Detection. AAAI 2027 (CCF-A), Montréal, Canada.
+
 - **Guofan Liu**, Yannan Sun, Qiang Liu, Xiaolong Zhang, Zhe Zhao, Junfei Wu, Shu Wu, Liang Wang. Mixture-of-Experts Multi-View Large Vision-Language Models for Multimodal Fake News Detection. IEEE Transactions on Multimedia (TMM, CCF-A), 2026.
 
 - Junfei Wu, Yue Ding, **Guofan Liu**, Tianze Xia, Ziyue Huang, Dianbo Sui, Qiang Liu, Shu Wu, Liang Wang, Tieniu Tan. SHARP: Steering Hallucination in LVLMs via Representation Engineering. Conference on Empirical Methods in Natural Language Processing (EMNLP, CCF-B), 2025.
