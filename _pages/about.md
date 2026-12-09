@@ -1,4 +1,4 @@
----
+<img width="432" height="51" alt="image" src="https://github.com/user-attachments/assets/fb9e0da0-83b4-46e3-b025-f45159b87beb" />---
 permalink: /
 title: ""
 excerpt: ""
@@ -20,6 +20,7 @@ redirect_from:
 My research interest includes multimodal large language models and multimodal tasks. 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper has been accepted for publication in AAAI 2027. 
 - *2026.01*: &nbsp;🎉🎉 Our paper has been accepted for publication in IEEE Transactions on Multimedia. 
 
 # 📝 Publications 
@@ -34,6 +35,8 @@ Mixture-of-Experts Multi-View Large Vision-Language Models for Multimodal Fake N
 </div>
 </div>
 -->
+
+- **Guofan Liu**, Yannan Sun, Qiang Liu, Lihua Zhang, Shu Wu, Liang Wang. I²-LoRA: Efficiently Adapting MLLMs for Multimodal Fake News Detection. AAAI (CCF-A), 2027.
 
 - **Guofan Liu**, Yannan Sun, Qiang Liu, Xiaolong Zhang, Zhe Zhao, Junfei Wu, Shu Wu, Liang Wang. Mixture-of-Experts Multi-View Large Vision-Language Models for Multimodal Fake News Detection. IEEE Transactions on Multimedia (TMM, CCF-A), 2026.
 
